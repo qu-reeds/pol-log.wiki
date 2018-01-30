@@ -3,6 +3,10 @@
 - [ ] http://www.reform.uk
 - [ ] http://www.reform.uk/reformer/thinking-on-its-own-ai-in-healthcare/
 
+## 18
+
+- [x] https://curia.europa.eu/jcms/upload/docs/application/pdf/2018-01/cp180004en.pdf
+
 ## 22
 
 - [x] https://www.ukri.org/news/uks-nationally-important-research-and-innovation-infrastructure-capabilities-to-be-mapped-for-first-time/
@@ -21,3 +25,4 @@
 ## 30
 
 - [ ] https://www.cennydd.com/writing/a-techies-rough-guide-to-gdpr
+- [ ] https://adactio.com/journal/13364
