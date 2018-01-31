@@ -26,3 +26,7 @@
 
 - [ ] https://www.cennydd.com/writing/a-techies-rough-guide-to-gdpr
 - [ ] https://adactio.com/journal/13364
+
+## 31
+
+- [x] http://www.ukauthority.com/news/7884/techuk-calls-for-ministers-for-digital-in-each-department
