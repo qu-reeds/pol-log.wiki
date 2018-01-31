@@ -26,6 +26,7 @@
 
 - [ ] https://www.cennydd.com/writing/a-techies-rough-guide-to-gdpr
 - [ ] https://adactio.com/journal/13364
+- [ ] http://www.parliament.uk/business/committees/committees-a-z/lords-select/ai-committee/publications/
 
 ## 31
 
