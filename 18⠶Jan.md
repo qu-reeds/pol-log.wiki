@@ -32,3 +32,4 @@
 
 - [x] http://www.ukauthority.com/news/7884/techuk-calls-for-ministers-for-digital-in-each-department
 - [ ] https://iapp.org/news/a/is-there-a-right-to-explanation-for-machine-learning-in-the-gdpr/
+- [ ] https://shift.newco.co/how-bikes-will-take-their-revenge-on-cars-and-help-us-reclaim-our-streets-588e49ddf027
