@@ -22,6 +22,11 @@
 - [x] https://www.gov.uk/government/publications/digital-charter
 - [x] https://www.gov.uk/government/speeches/reimagining-policy-making-for-4ir-closing-speech
 
+## 29
+
+- [ ] https://edps.europa.eu/press-publications/press-news/news_en#news_4544
+- [ ] https://edps.europa.eu/sites/edp/files/publication/18-01-25_eag_report_en.pdf
+
 ## 30
 
 - [ ] https://www.cennydd.com/writing/a-techies-rough-guide-to-gdpr
