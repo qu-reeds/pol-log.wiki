@@ -13,3 +13,5 @@
 - [ ] https://www.ucl.ac.uk/lbs/
 - [ ] https://www.thecipherbrief.com/article/tech/chinas-fourth-industrial-revolution-artificial-intelligence
 - [x] http://www.sciencemag.org/news/2018/02/china-s-massive-investment-artificial-intelligence-has-insidious-downside
+- [ ] https://www.mckinsey.com/global-themes/china/artificial-intelligence-implications-for-china
+- [ ] https://www.mckinsey.com/~/media/McKinsey/Global%20Themes/China/Artificial%20intelligence%20Implications%20for%20China/MGI-Artificial-intelligence-implications-for-China.ashx
