@@ -20,4 +20,4 @@
 ## 12
 
 - [ ] https://logicmag.io/03-austerity-is-an-algorithm/
-- [ ] https://medium.com/@aviv/can-we-survive-technology-2aceca302ff1
+- [ ] http://fortune.com/2013/01/13/can-we-survive-technology/
