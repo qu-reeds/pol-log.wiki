@@ -22,3 +22,7 @@
 - [ ] https://logicmag.io/03-austerity-is-an-algorithm/
 - [ ] http://fortune.com/2013/01/13/can-we-survive-technology/
 - [ ] https://medium.com/center-for-data-science/love-thy-neighbor-measuring-immigrant-integration-in-world-cities-using-twitter-data-b7b5ea1182c1
+
+## 13
+
+- [ ] https://www.whitehouse.gov/wp-content/uploads/2018/02/msar-fy2019.pdf
