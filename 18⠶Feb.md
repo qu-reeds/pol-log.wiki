@@ -26,3 +26,4 @@
 ## 13
 
 - [ ] https://www.whitehouse.gov/wp-content/uploads/2018/02/msar-fy2019.pdf
+- [ ] http://www.defenseone.com/politics/2015/06/how-china-building-biggest-commercial-military-empire-history/114853/
