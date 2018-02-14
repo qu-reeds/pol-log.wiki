@@ -28,3 +28,7 @@
 - [ ] https://www.whitehouse.gov/wp-content/uploads/2018/02/msar-fy2019.pdf
 - [ ] http://www.defenseone.com/politics/2015/06/how-china-building-biggest-commercial-military-empire-history/114853/
 - [x] http://www.publicbooks.org/invisible-algorithms-invisible-politics/
+
+## 14
+
+- [ ] https://www.technologyreview.com/s/610192/were-in-a-diversity-crisis-black-in-ais-founder-on-whats-poisoning-the-algorithms-in-our/
