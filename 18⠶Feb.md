@@ -32,3 +32,7 @@
 ## 14
 
 - [ ] https://www.technologyreview.com/s/610192/were-in-a-diversity-crisis-black-in-ais-founder-on-whats-poisoning-the-algorithms-in-our/
+
+## 15
+
+- [ ] https://www.oxfordinsights.com/insights/worldgovernmentsummit
