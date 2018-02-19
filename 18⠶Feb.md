@@ -36,3 +36,7 @@
 ## 15
 
 - [ ] https://www.oxfordinsights.com/insights/worldgovernmentsummit
+
+## 19
+
+- [ ] https://www.theguardian.com/gnm-press-office/2018/feb/19/jim-waterson-appointed-as-guardian-media-editor
