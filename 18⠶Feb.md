@@ -37,6 +37,13 @@
 
 - [ ] https://www.oxfordinsights.com/insights/worldgovernmentsummit
 
+## 17
+
+- https://mobile.twitter.com/CNAStech/status/964605311729336320
+
 ## 19
 
 - [ ] https://www.theguardian.com/gnm-press-office/2018/feb/19/jim-waterson-appointed-as-guardian-media-editor
+- [ ] www.c4isrnet.com/intel-geoint/2018/02/16/heres-where-the-pentagon-wants-to-invest-in-artificial-intelligence-in-2019/
+- [ ] https://www.c4isrnet.com/intel-geoint/2018/02/17/ai-makes-mattis-question-fundamental-beliefs-about-war/
+- [ ] https://oversight.house.gov/hearing/game-changers-artificial-intelligence-part/
